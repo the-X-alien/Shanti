@@ -12,13 +12,14 @@ A cross-platform desktop wellness app that monitors computer activity via AI to 
 
 ## Download
 
-Run the command for windows or mac on the website (linux support comming soon)
+Run the command for windows or mac on the website 
 
 ## Web Dashboard
 
 The web version is live at **https://shanti-help.vercel.app** — log in to view your stress history, manage email schedule, and track wellness trends.
 
 Devpost at **https://devpost.com/software/shanti-uqrlty**
+(Milpitas Hacks 3)
 
 ## Stack
 
